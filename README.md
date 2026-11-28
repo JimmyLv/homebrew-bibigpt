@@ -1,5 +1,7 @@
 # homebrew-bibigpt
 
+[![brew audit](https://github.com/JimmyLv/homebrew-bibigpt/actions/workflows/audit.yml/badge.svg)](https://github.com/JimmyLv/homebrew-bibigpt/actions/workflows/audit.yml)
+
 Homebrew Tap for [BibiGPT](https://bibigpt.co/) - AI Video/Audio Summary Assistant
 
 ## Installation
@@ -37,3 +39,9 @@ brew upgrade --cask bibigpt
 ## How this tap is updated
 
 The cask is bumped automatically by BibiGPT's release workflow: the Apple Silicon block after each release, the Intel block after each Intel build.
+Every change is checked by `brew style` and `brew audit` (see the badge above).
+
+## Official Homebrew cask
+
+BibiGPT has been submitted to the official cask repository ([Homebrew/homebrew-cask#301112](https://github.com/Homebrew/homebrew-cask/pull/301112)).
+Once it is merged, `brew install --cask bibigpt` will work without this tap, and this tap will move existing users over.

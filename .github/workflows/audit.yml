@@ -1,0 +1,19 @@
+name: brew audit
+
+# Checks every cask change, including the automatic version bumps pushed by
+# BibiGPT's release workflow, so a wrong sha256 or a 404 URL is caught at once.
+on:
+  push:
+    branches: [main]
+    paths: ["Casks/**", ".github/workflows/**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: macos-15
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew trust jimmylv/bibigpt || true
+      - run: brew style jimmylv/bibigpt
+      - run: brew audit --cask --online --strict --arch=all jimmylv/bibigpt/bibigpt
