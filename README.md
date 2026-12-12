@@ -18,7 +18,7 @@ brew install --cask bibigpt
 ```
 
 This installs BibiGPT.app to `/Applications` and creates the `bibi` CLI command.
-Apple Silicon and Intel Macs are both supported (Intel builds are released separately and may lag a few versions behind).
+Apple Silicon builds require macOS 14 Sonoma or later. Intel builds are released separately and may lag a few versions behind.
 
 ## Usage
 
