@@ -5,10 +5,14 @@ cask "bibigpt" do
   on_arm do
     version "4.875.0"
     sha256 "6f3a6632be47d1d073d99cd4591ef9bbfba0b7a072337bdb26e23238ae9b2684"
+
+    depends_on macos: :sonoma
   end
   on_intel do
     version "4.754.1"
     sha256 "0abc238c847c9591127bf939d32cdf966fa7d7d9de07036fd42ab59f330d6ff6"
+
+    depends_on macos: :any
   end
 
   url "https://bibigpt-apps.chatvid.ai/desktop-releases/BibiGPT-#{version}-darwin-#{arch}.dmg"
