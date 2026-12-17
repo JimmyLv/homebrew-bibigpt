@@ -2,7 +2,7 @@
 
 [![brew audit](https://github.com/JimmyLv/homebrew-bibigpt/actions/workflows/audit.yml/badge.svg)](https://github.com/JimmyLv/homebrew-bibigpt/actions/workflows/audit.yml)
 
-Homebrew Tap for [BibiGPT](https://bibigpt.co/) — AI audio/video summarizer for macOS (`BibiGPT.app` + `bibi` CLI). Summarize YouTube, Bilibili (B站), Xiaohongshu (小红书), Douyin (抖音), TikTok, podcasts, Coursera, and local audio/video/subtitle files (20+ sources) into clickable timestamped notes, SRT/VTT/plain-text transcripts, mind maps, visual analysis, and AI follow-up chat—usable in the desktop app, `bibi` CLI, or web at [bibigpt.co](https://bibigpt.co).
+Homebrew Tap for [BibiGPT](https://bibigpt.co/) — AI audio/video summarizer for macOS (`BibiGPT.app` + `bibi` CLI). Summarize YouTube, Bilibili (B站), Xiaohongshu (小红书), Douyin (抖音), TikTok, podcasts, Coursera, and local audio/video/subtitle files (30+ platforms) into clickable timestamped notes, SRT/VTT/plain-text transcripts, mind maps, visual analysis, and AI follow-up chat—usable in the desktop app, `bibi` CLI, or web at [bibigpt.co](https://bibigpt.co).
 
 ## Installation
 
