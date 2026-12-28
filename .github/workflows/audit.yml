@@ -7,11 +7,20 @@ on:
     branches: [main]
     paths: ["Casks/**", ".github/workflows/**"]
   pull_request:
+    paths: ["Casks/**", ".github/workflows/**"]
   workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: brew-audit-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   audit:
-    runs-on: macos-15
+    runs-on: macos-latest
+    timeout-minutes: 20
     steps:
       - uses: Homebrew/actions/setup-homebrew@main
       - run: brew trust jimmylv/bibigpt || true
