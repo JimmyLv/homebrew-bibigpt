@@ -26,5 +26,6 @@ jobs:
     steps:
       - uses: Homebrew/actions/setup-homebrew@main
       - run: brew trust jimmylv/bibigpt || true
-      - run: brew style jimmylv/bibigpt
+      # Target the cask .rb directly so brew style skips actionlint/shellcheck (no Intel bottles since Sep 2026).
+      - run: brew style --cask jimmylv/bibigpt/bibigpt
       - run: brew audit --cask --online --strict --arch=all jimmylv/bibigpt/bibigpt
